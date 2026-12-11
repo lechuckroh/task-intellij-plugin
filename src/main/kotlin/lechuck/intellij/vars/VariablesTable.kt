@@ -1,6 +1,5 @@
 package lechuck.intellij.vars
 
-import com.intellij.execution.ExecutionBundle
 import com.intellij.execution.util.ListTableWithButtons
 import com.intellij.icons.AllIcons
 import com.intellij.ide.CopyProvider
@@ -26,7 +25,7 @@ open class VariablesTable : ListTableWithButtons<Variable>() {
     private var myPasteEnabled = false
 
     init {
-        tableView.emptyText.text = ExecutionBundle.message("empty.text.no.variables")
+        tableView.emptyText.text = "No variables"
         val copyAction = ActionManager.getInstance().getAction(IdeActions.ACTION_COPY)
         copyAction?.registerCustomShortcutSet(
             copyAction.shortcutSet,

@@ -10,6 +10,7 @@ import com.intellij.ui.content.ContentFactory
  * Registers the tool window declared in plugin.xml. `DumbAware` and CLI-based discovery (see
  * [lechuck.intellij.discovery.TaskDiscovery]) mean this never needs the project's indexes.
  */
+@JvmDefaultWithoutCompatibility
 class TaskExplorerToolWindowFactory : ToolWindowFactory, DumbAware {
     override fun createToolWindowContent(project: Project, toolWindow: ToolWindow) {
         val panel = TaskExplorerPanel(project)
